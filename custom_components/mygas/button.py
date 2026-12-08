@@ -142,4 +142,4 @@ async def async_setup_entry(
                     for entity_description in BUTTON_DESCRIPTIONS
                 )
 
-    async_add_entities(entities, True)
+    async_add_entities(entities)

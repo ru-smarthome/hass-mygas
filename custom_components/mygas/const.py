@@ -14,7 +14,7 @@ ACCOUNT_MODEL: Final = "Лицевой счет"
 SERVICE_MODEL: Final = "Услуга"
 
 API_TIMEOUT: Final = 30
-API_MAX_TRIES: Final = 3
+API_MAX_TRIES: Final = 5
 API_RETRY_DELAY: Final = 10
 
 PLATFORMS: list[Platform] = [Platform.BUTTON, Platform.SENSOR]
